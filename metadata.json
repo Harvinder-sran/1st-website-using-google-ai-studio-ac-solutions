@@ -1,0 +1,7 @@
+{
+  "name": "1st Website using Google AI Studio AC Solutions",
+  "description": "A premium landing page for HVAC and AC repair services with an integrated AI diagnostics assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
